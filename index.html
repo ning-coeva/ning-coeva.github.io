@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ning Coeva — AI Cognitive Architecture & Behavioral Continuity Researcher</title>
+<meta name="description" content="Independent researcher working on cognitive architecture, behavioral continuity, and structured intelligence for AI systems. Published at CHI 2026 and ICLR 2026.">
+<meta name="keywords" content="Ning Coeva, Yaning Zheng, AI research, cognitive architecture, behavioral continuity, structured intelligence, multi-agent systems, HCI, MDMA, SEF, EMSA, ContinuityBench">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf8f4;
+  --bg-warm: #f4f1eb;
+  --bg-card: #ffffff;
+  --bg-card-hover: #fdfcfa;
+  --text: #1a1916;
+  --text-secondary: #55524a;
+  --text-dim: #8f8b82;
+  --accent: #8b6d4f;
+  --accent-hover: #6e5640;
+  --iclr: #3d7a62;
+  --iclr-bg: #eef6f2;
+  --chi: #4a5f8a;
+  --chi-bg: #eef1f7;
+  --border: #e5e1d9;
+  --border-light: #ede9e2;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.04);
+  --shadow-md: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+header {
+  padding: 72px 0 52px;
+}
+
+.name {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 2.6rem;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  color: var(--text);
+  line-height: 1.12;
+}
+
+.name-alt {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.82rem;
+  color: var(--text-dim);
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  margin-top: 6px;
+  margin-bottom: 24px;
+}
+
+.tagline {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  font-weight: 300;
+  max-width: 600px;
+  line-height: 1.8;
+}
+
+.contact-row {
+  margin-top: 24px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.contact-row a {
+  font-size: 0.84rem;
+  color: var(--accent);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+  transition: color 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.contact-row a:hover { color: var(--accent-hover); }
+
+.contact-row .sep {
+  color: var(--border);
+  font-size: 0.65rem;
+  user-select: none;
+}
+
+.header-rule {
+  width: 48px;
+  height: 1.5px;
+  background: var(--border);
+  border: none;
+  margin-top: 36px;
+}
+
+section { padding: 44px 0; }
+
+.section-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 24px;
+}
+
+.about-text {
+  font-size: 0.98rem;
+  color: var(--text-secondary);
+  font-weight: 300;
+  line-height: 1.85;
+  max-width: 640px;
+}
+
+.about-text strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.research-item {
+  padding: 24px 26px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.3s, border-color 0.3s;
+}
+
+.research-item:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border);
+}
+
+.research-item h3 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.12rem;
+  font-weight: 400;
+  color: var(--text);
+  margin-bottom: 3px;
+  line-height: 1.35;
+}
+
+.research-item .abbr {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+
+.research-item p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 300;
+  line-height: 1.72;
+}
+
+.pub-group { margin-bottom: 32px; }
+.pub-group:last-child { margin-bottom: 0; }
+
+.pub-venue {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.73rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  margin-bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 10px 4px 8px;
+  border-radius: 5px;
+}
+
+.pub-venue .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.pub-venue.iclr { color: var(--iclr); background: var(--iclr-bg); }
+.pub-venue.iclr .dot { background: var(--iclr); }
+.pub-venue.chi { color: var(--chi); background: var(--chi-bg); }
+.pub-venue.chi .dot { background: var(--chi); }
+
+.pub-item {
+  padding: 14px 0;
+  border-top: 1px solid var(--border-light);
+}
+
+.pub-item:first-of-type {
+  border-top: none;
+  padding-top: 2px;
+}
+
+.pub-title {
+  font-size: 0.95rem;
+  color: var(--text);
+  font-weight: 400;
+  line-height: 1.55;
+  margin-bottom: 5px;
+}
+
+.pub-meta {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  font-weight: 300;
+}
+
+.pub-meta .workshop {
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.project-card {
+  padding: 26px 28px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.3s, border-color 0.3s;
+}
+
+.project-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border);
+}
+
+.project-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.project-header h3 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.project-header .version {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: var(--text-dim);
+}
+
+.project-card p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 300;
+  line-height: 1.72;
+  margin-bottom: 14px;
+}
+
+.project-link {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.project-link:hover { color: var(--accent-hover); }
+
+footer {
+  padding: 48px 0 56px;
+  border-top: 1px solid var(--border-light);
+  margin-top: 8px;
+}
+
+footer p {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  font-weight: 300;
+}
+
+@media (max-width: 600px) {
+  body { padding: 0 20px; }
+  header { padding: 48px 0 36px; }
+  .name { font-size: 2rem; }
+  section { padding: 36px 0; }
+  .research-item { padding: 20px 22px; }
+}
+
+@keyframes softIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+header { animation: softIn 0.6s ease-out; }
+section:nth-of-type(1) { animation: softIn 0.6s ease-out 0.08s both; }
+section:nth-of-type(2) { animation: softIn 0.6s ease-out 0.16s both; }
+section:nth-of-type(3) { animation: softIn 0.6s ease-out 0.24s both; }
+section:nth-of-type(4) { animation: softIn 0.6s ease-out 0.32s both; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1 class="name">Ning Coeva</h1>
+  <p class="name-alt">Yaning Zheng · 郑雅宁</p>
+  <p class="tagline">Independent researcher working on cognitive architecture, behavioral continuity, and structured intelligence for AI systems.</p>
+  <div class="contact-row">
+    <a href="mailto:coevaxlumen.log@gmail.com">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+      coevaxlumen.log@gmail.com
+    </a>
+    <span class="sep">·</span>
+    <a href="https://github.com/ning-coeva" target="_blank" rel="noopener">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+      GitHub
+    </a>
+  </div>
+  <hr class="header-rule">
+</header>
+
+<section>
+  <div class="section-label">About</div>
+  <p class="about-text">
+    I study how AI systems can maintain <strong>structural and behavioral consistency</strong> across extended interactions — not through scaling memory or parameters, but through cognitive architecture design, energy-aware processing, and engineered continuity mechanisms.
+    <br><br>
+    My work spans <strong>cognitive architecture for AI</strong>, <strong>behavioral continuity in agentic LLMs</strong>, <strong>structured intelligence</strong>, and <strong>human-AI interaction design</strong>. I develop theoretical frameworks and engineer runtime systems that keep AI agents structurally stable under high-entropy conditions — addressing drift, identity collapse, and the gap between single-turn capability and sustained coherent operation.
+    <br><br>
+    Published across <strong>CHI 2026</strong> and <strong>ICLR 2026</strong> workshops, with work covering structured energy models, multi-agent coordination substrates, cognitive rhythm in HCI, process-level explainability, and behavioral continuity engineering.
+  </p>
+</section>
+
+<section>
+  <div class="section-label">Research</div>
+  <div class="research-grid">
+    <div class="research-item">
+      <h3>Structural Energy Framework</h3>
+      <div class="abbr">SEF</div>
+      <p>A three-state energy model (Drive / Adaptive / Gear-down) for governing how AI systems allocate cognitive resources, shift reasoning depth, and maintain rhythmic continuity. Introduces energy-conditioned thinking and halting logic as alternatives to uniform compute allocation.</p>
+    </div>
+    <div class="research-item">
+      <h3>Multi-Domain Mind Architecture</h3>
+      <div class="abbr">MDMA</div>
+      <p>A non-personhood cognitive architecture that organizes intelligence across concurrent functional domains rather than a single reasoning stream. Defines structural continuity as distinct from identity continuity, with human-primary control and domain isolation as safety primitives.</p>
+    </div>
+    <div class="research-item">
+      <h3>Engineering Mental Structure API</h3>
+      <div class="abbr">EMSA</div>
+      <p>The runtime layer that turns cognitive architecture into executable state machines and control signals. Engineers behavioral continuity through slow-variable protection, drift detection, and explicit two-phase commit protocols that prevent models from silently altering their own structural parameters.</p>
+    </div>
+    <div class="research-item">
+      <h3>Inverse Reasoning &amp; Behavioral Diagnostics</h3>
+      <div class="abbr">Inverse Reasoner v0.1–v0.8</div>
+      <p>A diagnostic-to-intervention toolchain that reverse-engineers model cognitive states from external behavior. Progresses from path analysis and activation mapping to crash prediction, persona orchestration, and structural energy visualization — enabling observation, prediction, and shaping of model behavior at the process level.</p>
+    </div>
+    <div class="research-item">
+      <h3>Structured Intelligence &amp; Causal Processing</h3>
+      <div class="abbr">SPU · World-OS</div>
+      <p>A software-layer approach to structured reasoning that processes objects, relations, schemas, and causal chains instead of dense matrix computation. Includes a causal inference engine validated across biomedical knowledge graphs, a world-rule system, and a memory kernel for deterministic, explainable reasoning.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Publications</div>
+  <div class="pub-group">
+    <div class="pub-venue iclr"><span class="dot"></span>ICLR 2026</div>
+    <div class="pub-item">
+      <p class="pub-title">Behavioral Continuity in Agentic LLMs: An Engineering Mental Structure Approach</p>
+      <p class="pub-meta"><span class="workshop">Workshop on Reliable Autonomy</span></p>
+    </div>
+    <div class="pub-item">
+      <p class="pub-title">Energy-Conditioned Thinking: A Three-State Framework for Adaptive Depth and Halting</p>
+      <p class="pub-meta"><span class="workshop">Workshop on Latent & Implicit Thinking (LIT)</span></p>
+    </div>
+    <div class="pub-item">
+      <p class="pub-title">Beyond Text-Passing: Shared Cognitive Substrates for Multi-Agent LLM Coordination</p>
+      <p class="pub-meta"><span class="workshop">Workshop on Multi-Agent Learning</span></p>
+    </div>
+  </div>
+  <div class="pub-group">
+    <div class="pub-venue chi"><span class="dot"></span>CHI 2026</div>
+    <div class="pub-item">
+      <p class="pub-title">Designing for Cognitive Rhythm: A Three-State Model for Managing Mental Energy in Tools for Thought</p>
+      <p class="pub-meta"><span class="workshop">W60 — Tools for Thought</span></p>
+    </div>
+    <div class="pub-item">
+      <p class="pub-title">Cognitive Rhythm as an Oversight Interface: Stop Rubber-Stamping through State-Aware Interaction</p>
+      <p class="pub-meta"><span class="workshop">W4 — AI CHAOS!</span></p>
+    </div>
+    <div class="pub-item">
+      <p class="pub-title">From Scores to Stories: Interaction Traces as Context for Cognitive Personal Informatics</p>
+      <p class="pub-meta"><span class="workshop">W57 — The Future of Cognitive Personal Informatics</span></p>
+    </div>
+    <div class="pub-item">
+      <p class="pub-title">Beyond Output Explanations: Process-Level Legibility for Agentic AI Systems</p>
+      <p class="pub-meta"><span class="workshop">W39 — HCXAI (Human-Centered Explainable AI)</span></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Open Source</div>
+  <div class="project-card">
+    <div class="project-header">
+      <h3>ContinuityBench</h3>
+      <span class="version">v0.1</span>
+    </div>
+    <p>A benchmark for evaluating behavioral continuity in LLM-based agents. Measures whether AI systems maintain structural consistency — stable reasoning patterns, goal persistence, and identity coherence — across extended, high-entropy interactions.</p>
+    <a class="project-link" href="https://github.com/ning-coeva/continuity-bench" target="_blank" rel="noopener">github.com/ning-coeva/continuity-bench →</a>
+  </div>
+</section>
+
+<footer>
+  <p>Ning Coeva · 2026</p>
+</footer>
+
+</body>
+</html>
